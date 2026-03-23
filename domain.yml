@@ -1,0 +1,31 @@
+version: "3.1"
+
+intents:
+  - saudacao
+  - despedida
+  - pergunta_clima
+  - informa_localizacao
+  - desafia_bot
+
+entities:
+  - city
+
+responses:
+  utter_saudacao:
+  - text: "Olá! Como posso te ajudar hoje?"
+
+  utter_despedida:
+  - text: "Até mais! Tenha um ótimo dia!"
+
+  utter_pergunta_clima:
+  - text: "Claro, poderia me informar a cidade?"
+
+  utter_soubot:
+  - text: "Sou apenas um chatbot criado para informar sobre o clima."
+
+actions:
+  - action_informa_clima
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

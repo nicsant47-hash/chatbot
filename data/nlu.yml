@@ -1,0 +1,48 @@
+version: "3.1"
+
+nlu:
+- intent: saudacao
+  examples: |
+    - oi
+    - olá
+    - opa
+    - salve!
+    - eai?
+    - tudo bem?
+    - como vai?
+    - bom dia
+    - boa tarde
+    - boa noite
+    - ok!
+    - beleza!
+
+- intent: despedida
+  examples: |
+    - vlw
+    - valeu
+    - até!
+    - até mais!
+    - adeus
+    - até breve!
+
+- intent: pergunta_clima
+  examples: |
+    - Como está o tempo
+    - Como está o clima
+    - Me dê a previsão do tempo
+    - Como será o clima hoje
+    - Como será o tempo hoje
+
+- intent: informa_localizacao
+  examples: |
+    - [London](city)
+    - [New York](city)
+    - [Tokyo](city)
+    - [Paris](city)
+
+- intent: desafia_bot
+  examples: |
+    - O que é você
+    - O que é voce
+    - Você parece doido
+    - Você parece estranho
